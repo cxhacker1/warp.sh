@@ -1148,8 +1148,8 @@ Print_Usage() {
     echo -e "
 Cloudflare WARP Installer Ver ${shVersion}
 
-USAGE:
-    bash <(curl -fsSL git.io/warp.sh) [SUBCOMMAND]
+USAGE:    ./warp.sh [SUBCOMMANDS]
+
 
 SUBCOMMANDS:
     install         Install Cloudflare WARP Official Linux Client
