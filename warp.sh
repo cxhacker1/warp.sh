@@ -262,25 +262,23 @@ Init_WARP_Client() {
     if [[ ${WARP_Client_SelfStart} != enabled || ${WARP_Client_Status} != active ]]; then
         Install_WARP_Client
     fi
-    if [[ $(warp-cli --accept-tos registration show) = *Missing* ]]; then
         log INFO "Cloudflare WARP Account Registration in progress..."
-        warp-cli --accept-tos registration new
-    fi
+        warp-cli registration new
 }
 
 Connect_WARP() {
     log INFO "Connecting to WARP..."
-    warp-cli --accept-tos connect
+    warp-cli connect
 }
 
 Disconnect_WARP() {
     log INFO "Disconnect from WARP..."
-    warp-cli --accept-tos disconnect
+    warp-cli disconnect
 }
 
 Set_WARP_Mode_Proxy() {
     log INFO "Setting up WARP Proxy Mode..."
-    warp-cli --accept-tos mode proxy
+    warp-cli mode proxy
 }
 
 Enable_WARP_Client_Proxy() {
