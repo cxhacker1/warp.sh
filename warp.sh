@@ -266,6 +266,16 @@ Stop_WARP_Client() {
     fi
 }
 
+Enable_WARP_Client() {
+    log INFO "Enable Cloudflare WARP Client..."
+    systemctl enable warp-svc
+}
+
+Disable_WARP_Client() {
+    log INFO "Disable Cloudflare WARP Client..."
+    systemctl disable warp-svc
+}
+
 Init_WARP_Client() {
     Check_WARP_Client
     if [[ ${WARP_Client_SelfStart} != enabled || ${WARP_Client_Status} != active ]]; then
