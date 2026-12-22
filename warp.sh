@@ -1021,6 +1021,8 @@ ${Menu_Title}
  ${FontColor_Green_Bold}3${FontColor_Suffix}. 重启 WARP 官方客户端
  ${FontColor_Green_Bold}4${FontColor_Suffix}. 卸载 WARP 官方客户端
  ${FontColor_Green_Bold}5${FontColor_Suffix}. 关闭 WARP 官方客户端
+ ${FontColor_Green_Bold}6${FontColor_Suffix}. 开启 开机自启 WARP 官方客户端
+ ${FontColor_Green_Bold}7${FontColor_Suffix}. 禁用 开机自启 WARP 官方客户端
 "
     unset MenuNumber
     read -p "请输入选项: " MenuNumber
@@ -1043,6 +1045,12 @@ ${Menu_Title}
         ;;
     5)
         Stop_WARP_Client
+        ;;
+    6)
+        Enable_WARP_Client
+        ;;
+    7)
+        Disable_WARP_Client
         ;;
     *)
         log ERROR "无效输入！"
