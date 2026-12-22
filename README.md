@@ -43,9 +43,14 @@ Supported platform architecture:
 
 ```bash
 bash <(curl -fsSL git.io/warp.sh) [SUBCOMMAND]
+
 # or
 wget git.io/warp.sh
 bash warp.sh [SUBCOMMAND]
+
+# or 中文菜单
+bash <(curl -fsSL git.io/warp.sh) menu
+
 ```
 
 ### Subcommands
