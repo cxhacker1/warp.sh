@@ -1010,6 +1010,7 @@ ${Menu_Title}
  ${FontColor_Green_Bold}2${FontColor_Suffix}. 关闭 SOCKS5 代理
  ${FontColor_Green_Bold}3${FontColor_Suffix}. 重启 WARP 官方客户端
  ${FontColor_Green_Bold}4${FontColor_Suffix}. 卸载 WARP 官方客户端
+ ${FontColor_Green_Bold}5${FontColor_Suffix}. 关闭 WARP 官方客户端
 "
     unset MenuNumber
     read -p "请输入选项: " MenuNumber
@@ -1029,6 +1030,9 @@ ${Menu_Title}
         ;;
     4)
         Uninstall_WARP_Client
+        ;;
+    5)
+        Stop_WARP_Client
         ;;
     *)
         log ERROR "无效输入！"
