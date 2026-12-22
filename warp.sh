@@ -271,13 +271,9 @@ Init_WARP_Client() {
 Connect_WARP() {
     log INFO "Connecting to WARP..."
     warp-cli --accept-tos connect
-    log INFO "Enable WARP Always-On..."
-    warp-cli --accept-tos enable-always-on
 }
 
 Disconnect_WARP() {
-    log INFO "Disable WARP Always-On..."
-    warp-cli --accept-tos disable-always-on
     log INFO "Disconnect from WARP..."
     warp-cli --accept-tos disconnect
 }
@@ -295,7 +291,7 @@ Enable_WARP_Client_Proxy() {
 }
 
 Get_WARP_Proxy_Port() {
-    WARP_Proxy_Port='40000'
+    warp-cli --accept-tos proxy port 40000
 }
 
 Print_Delimiter() {
