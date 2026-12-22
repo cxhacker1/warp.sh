@@ -1161,6 +1161,7 @@ USAGE:    ./warp.sh [SUBCOMMANDS]
 SUBCOMMANDS:
     install         Install Cloudflare WARP Official Linux Client
     uninstall       uninstall Cloudflare WARP Official Linux Client
+    stop            Stop Cloudflare WARP Official Linux Client
     restart         Restart Cloudflare WARP Official Linux Client
     proxy           Enable WARP Client Proxy Mode (default SOCKS5 port: 40000)
     unproxy         Disable WARP Client Proxy Mode
@@ -1196,6 +1197,9 @@ if [ $# -ge 1 ]; then
         ;;
     uninstall)
         Uninstall_WARP_Client
+        ;;
+    stop)
+        Stop_WARP_Client
         ;;
     restart)
         Restart_WARP_Client
