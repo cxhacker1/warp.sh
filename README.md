@@ -42,14 +42,14 @@ Supported platform architecture:
 ## Usage
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/cxhacker1/main/warp.sh) [SUBCOMMAND]
+bash <(curl -Ls https://raw.githubusercontent.com/cxhacker1/main/warp.sh) [SUBCOMMAND]
 
 # or
 wget https://raw.githubusercontent.com/cxhacker1/main/warp.sh
 bash warp.sh [SUBCOMMAND]
 
 # or 中文菜单
-bash <(curl -fsSL https://raw.githubusercontent.com/cxhacker1/main/warp.sh) menu
+bash <(curl -Ls https://raw.githubusercontent.com/cxhacker1/main/warp.sh) menu
 
 ```
 
