@@ -257,6 +257,15 @@ Restart_WARP_Client() {
     fi
 }
 
+Stop_WARP_Client() {
+    log INFO "Stop Cloudflare WARP Client..."
+    systemctl stop warp-svc
+    Check_WARP_Client
+    if [[ ${WARP_Client_Status} = inactive ]]; then
+        log INFO "Cloudflare WARP Client has been Stopped."
+    fi
+}
+
 Init_WARP_Client() {
     Check_WARP_Client
     if [[ ${WARP_Client_SelfStart} != enabled || ${WARP_Client_Status} != active ]]; then
