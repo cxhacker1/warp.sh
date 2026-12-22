@@ -1103,6 +1103,7 @@ ${Menu_Title}
  ${FontColor_Green_Bold}6${FontColor_Suffix}. 自动配置 WARP WireGuard IPv6 网络
  ${FontColor_Green_Bold}7${FontColor_Suffix}. 自动配置 WARP WireGuard 双栈全局网络
  ${FontColor_Green_Bold}8${FontColor_Suffix}. 管理 WARP WireGuard 网络
+ ${FontColor_Green_Bold}9${FontColor_Suffix}. 退出
 "
     unset MenuNumber
     read -p "请输入选项: " MenuNumber
@@ -1132,6 +1133,9 @@ ${Menu_Title}
     8)
         Menu_WARP_WireGuard
         ;;
+    9)
+        exit 0
+        ;;
     *)
         log ERROR "无效输入！"
         sleep 2s
@@ -1142,7 +1146,7 @@ ${Menu_Title}
 
 Print_Usage() {
     echo -e "
-Cloudflare WARP Installer [${shVersion}]
+Cloudflare WARP Installer Ver ${shVersion}
 
 USAGE:
     bash <(curl -fsSL git.io/warp.sh) [SUBCOMMAND]
@@ -1175,8 +1179,6 @@ cat <<-'EOM'
   [0;1;36;96m\[0m [0;1;34;94mV[0m  [0;1;35;95mV[0m [0;1;31;91m/[0m [0;1;33;93m_[0;1;32;92m__[0m [0;1;36;96m\[0;1;34;94m|[0m  [0;1;35;95m_[0m [0;1;31;91m<[0;1;33;93m|[0m  [0;1;32;92m_[0;1;36;96m_/[0m   [0;1;35;95m|[0m [0;1;31;91m|[0;1;33;93m|[0m [0;1;32;92m|[0m [0;1;36;96m|[0m [0;1;34;94m\_[0;1;35;95m_[0m [0;1;31;91m\[0m [0;1;33;93m||[0m [0;1;32;92m([0;1;36;96m_|[0m [0;1;34;94m|[0m [0;1;35;95m|[0m [0;1;31;91m|[0m  [0;1;32;92m__[0;1;36;96m/[0m [0;1;34;94m|[0m   
    [0;1;34;94m\[0;1;35;95m_/[0;1;31;91m\_[0;1;33;93m/_[0;1;32;92m/[0m   [0;1;34;94m\_[0;1;35;95m\_[0;1;31;91m|[0m [0;1;33;93m\_[0;1;32;92m\_[0;1;36;96m|[0m     [0;1;31;91m|_[0;1;33;93m__[0;1;32;92m|_[0;1;36;96m|[0m [0;1;34;94m|_[0;1;35;95m|_[0;1;31;91m__[0;1;33;93m/\[0;1;32;92m__[0;1;36;96m\_[0;1;34;94m_,[0;1;35;95m_|[0;1;31;91m_|[0;1;33;93m_|[0;1;32;92m\_[0;1;36;96m__[0;1;34;94m|_[0;1;35;95m|[0m   
                                                                     
-Copyright (C) P3TERX.COM | https://github.com/P3TERX/warp.sh
-
 EOM
 
 if [ $# -ge 1 ]; then
