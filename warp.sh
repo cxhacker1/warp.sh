@@ -291,7 +291,7 @@ Enable_WARP_Client_Proxy() {
 }
 
 Get_WARP_Proxy_Port() {
-    warp-cli --accept-tos proxy port 40000
+    WARP_Proxy_Port='40000'
 }
 
 Print_Delimiter() {
