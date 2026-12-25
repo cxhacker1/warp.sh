@@ -1094,7 +1094,8 @@ ${Menu_Title}
  -
  ${FontColor_Green_Bold}1${FontColor_Suffix}. 查看 WARP WireGuard 日志
  ${FontColor_Green_Bold}2${FontColor_Suffix}. 重启 WARP WireGuard 服务
- ${FontColor_Green_Bold}3${FontColor_Suffix}. 关闭 WARP WireGuard 网络
+ ${FontColor_Green_Bold}3${FontColor_Suffix}. 开启 WARP WireGuard 网络
+ ${FontColor_Green_Bold}4${FontColor_Suffix}. 关闭 WARP WireGuard 网络
 "
     unset MenuNumber
     read -p "请输入选项: " MenuNumber
@@ -1110,6 +1111,9 @@ ${Menu_Title}
         Restart_WireGuard
         ;;
     3)
+        Enable_WireGuard
+        ;;
+    4)
         Disable_WireGuard
         ;;
     *)
